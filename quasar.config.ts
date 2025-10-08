@@ -215,8 +215,15 @@ export default defineConfig((/* ctx */) => {
        * @example [ 'my-script.ts', 'sub-folder/my-other-script.js' ]
        */
       extraScripts: [],
+    vitePlugins: [
+  [
+    'vite-plugin-checker',
+    {
+      enableBuild: false,
+      overlay: false, // 👈 ปิด error overlay ตอน dev/test
     },
+  ],
+],
+  },
   };
 });
-
-
