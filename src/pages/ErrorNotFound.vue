@@ -7,7 +7,7 @@
 
       <q-btn
         class="q-mt-xl"
-        color="white"
+        color="red"
         text-color="blue"
         unelevated
         to="/"
